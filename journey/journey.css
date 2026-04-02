@@ -1,0 +1,187 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    transition: all 0.4s ease-in-out; /* Slightly longer transition */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #003366; /* Navy blue background */
+    background-image: radial-gradient(circle at top left, #003366, #0055cc);
+    overflow-x: hidden;
+}
+
+/* Header Styles */
+header {
+    background-color: #f10707; /* Red and white stripes */
+    background-image: repeating-linear-gradient(45deg, #fd0000, #ff0000 20px, #FFFFFF 20px, #FFFFFF 40px);
+    color: #000000;
+    padding: 1.5em;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    transform: translateY(0);
+    transition: transform 0.3s ease-in-out;
+    position: relative;
+    z-index: 2;
+}
+
+header:hover {
+    transform: translateY(-10px);
+}
+
+/* Navigation Styles */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav li {
+    margin-right: 50px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav li:hover {
+    transform: scale(1.2);
+}
+
+nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #0055cc;
+}
+
+/* Main Content Styles */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    background-color: #FFFFFF; /* White background */
+    padding: 2em;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    border: 2px solid #003366; /* Navy blue border */
+    transition: all 0.3s ease-in-out;
+    width: 80%;
+    border-radius: 15px;
+}
+
+section:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 28px;
+    margin-top: 0;
+    color: #fd0000; /* Red */
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    transition: color 0.3s ease-in-out;
+}
+
+h1:hover {
+    color: #0055cc;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+li:hover {
+    transform: scale(1.1);
+}
+
+/* Footer Styles */
+footer {
+    background-color: #fd0000; /* Red */
+    color: #FFFFFF;
+    padding: 1.5em;
+    text-align: center;
+    clear: both;
+    transition: all 0.3s ease-in-out;
+}
+
+footer:hover {
+    transform: translateY(-10px);
+}
+
+/* Captain America Shield Styles */
+.shield {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    background-color: #fd0000;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    border: 10px solid #FFFFFF; /* Outer white ring */
+    background-image: radial-gradient(circle at center, #0055cc 20%, #fd0000 60%);
+    transition: all 0.4s ease-in-out;
+}
+
+.shield:before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+}
+
+.shield:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    background-color: #0055cc;
+    border-radius: 50%;
+}
+
+.shield:hover {
+    transform: translate(-50%, -50%) scale(1.15) rotate(360deg);
+}
+
+/* Star in the shield */
+.shield .star {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    background-image: url('journey/star.png'); /* Replace with your star image */
+    background-size: contain;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captain America Movies</title>
+    <link rel="icon" type="image/x-icon" href="icon.png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            transition: background-color 10s ease-in-out;
+        }
+
+        header {
+            background-image: url('banner.png'); /* Use your local PNG file */
+background-size: 110% 100%; /* or background-size: contain; */
+background-position: center;
+color: #fff;
+padding: 2.0em;
+text-align: center;
+font-family: 'Montserrat', sans-serif;
+font-size: 2rem;
+text-transform: uppercase;
+letter-spacing: 2px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2em;
+        }
+
+        .movie {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 1em;
+            width: 300px;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .movie:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .movie img {
+            width: 100%;
+            border-bottom: 5px solid #d62828;
+            transition: filter 0.3s ease-in-out;
+        }
+
+        .movie:hover img {
+            filter: grayscale(50%);
+        }
+
+        .movie h3 {
+            padding: 1em;
+            font-size: 1.5rem;
+            background-color: #0b3d91;
+            color: #fff;
+            margin: 0;
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 1px;
+            transition: background-color 0.3s ease-in-out;
+        }
+
+        .movie p {
+            padding: 1em;
+            font-size: 1rem;
+            line-height: 1.6;
+            text-align: center;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .movie a {
+            display: block;
+            text-align: center;
+            padding: 1em;
+            color: #fff;
+            background-color: #d62828;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+            transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        .movie a:hover {
+            background-color: #b22222;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #0b3d91;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Captain America Movies
+    </header>
+
+    <div class="container">
+        <!-- Movie 1 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.jpg" alt="Captain America: The First Avenger">
+            <h3>Captain America: The First Avenger</h3>
+            <p>Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a "Super-Soldier serum".</p>
+            <a href="https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 2 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Captain_America_The_Winter_Soldier_poster.jpg?20191013163009" alt="Captain America: The Winter Soldier">
+            <h3>Captain America: The Winter Soldier</h3>
+            <p>As Steve Rogers struggles to embrace his role in the modern world, he teams up with Black Widow and a new ally, the Falcon, to battle a new threat.</p>
+            <a href="https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 3 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg" alt="Marvel's The Avengers">
+            <h3>Marvel's The Avengers</h3>
+            <p>Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.</p>
+            <a href="https://en.wikipedia.org/wiki/The_Avengers_(2012_film)" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 4 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg" alt="Avengers: Age of Ultron">
+            <h3>Avengers: Age of Ultron</h3>
+            <p>The Avengers must stop the rogue AI Ultron from enacting his terrible plan to wipe out humanity.</p>
+            <a href="https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 5 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg" alt="Captain America: Civil War">
+            <h3>Captain America: Civil War</h3>
+            <p>Political interference in the Avengers' activities causes a rift between former allies Captain America and Iron Man.</p>
+            <a href="https://en.wikipedia.org/wiki/Captain_America:_Civil_War" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 6 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg" alt="Avengers: Infinity War">
+            <h3>Avengers: Infinity War</h3>
+            <p>The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.</p>
+            <a href="https://en.wikipedia.org/wiki/Avengers:_Infinity_War" target="_blank">Learn More</a>
+        </div>
+
+        <!-- Movie 7 -->
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg" alt="Avengers: Endgame">
+            <h3>Avengers: Endgame</h3>
+            <p>After the devastating events of Infinity War, the remaining Avengers assemble once more to reverse Thanos' actions and restore balance to the universe.</p>
+            <a href="https://en.wikipedia.org/wiki/Avengers:_Endgame" target="_blank">Learn More</a>
+        </div>
+         <!-- Movie 8-->
+         <div class="movie">
+            <img src="untitled.png" alt="Marvels Untitled Movie">
+            <h3>Marvels Untitled Movie</h3>
+            <p>Marvel Studios has several untitled films planned for release in the coming years, including sequels, reboots, and other new projects.</p>
+            <a href="https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films" target="_blank">Learn More</a>
+         </div>
+          <!-- Movie 9 -->
+        <div class="movie">
+            <img src=" untitled.png" alt="Marvels Untitled Movie">
+            <h3>Marvels Untitled Movie</h3>
+            <p>Marvel Studios has several untitled films planned for release in the coming years, including sequels, reboots, and other new projects.</p>
+            <a href="https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films" target="_blank">Learn More</a>
+        </div>
+    
+
+    <footer>
+        &copy; 2024 Captain America. All Rights Reserved.
+    </footer>
+</body>
+</html>

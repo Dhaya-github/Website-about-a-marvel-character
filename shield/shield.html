@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captain America's Shield</title>
+    <link rel="icon" type="image/x-icon" href="icon.png">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        /* Parallax Section */
+        
+        .parallax {
+            background-image: url('marvel-1943-rise-of-hydra.gif');
+            height: 100vh;
+            background-attachment: fixed;
+            background-position: right;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+        }
+        
+        .parallax h1 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.8);
+            font-size: 4rem;
+            text-align: center;
+            opacity: 0;
+            transition: 1s;
+            /* ensure heading sits above the dark overlay */
+            z-index: 2;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+        }
+        
+        .parallax h1.show {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+        
+        .parallax::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            /* keep overlay behind the heading and allow interactions through it if needed */
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        section {
+            padding: 4em 2em;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        
+        section:nth-of-type(even) {
+            background-color: #e6e6e6;
+        }
+        
+        section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #0b3d91;
+            margin-bottom: 1em;
+        }
+        
+        section p,
+        section ul {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.6;
+        }
+        
+        section ul {
+            padding-left: 20px;
+        }
+        /* Video Section */
+        
+        .video-container {
+            max-width: 800px;
+            margin: 2em auto;
+            aspect-ratio: 16 / 9;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 5px solid #d62828;
+        }
+        
+        footer {
+            background-color: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+        
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #d62828;
+            color: white;
+            padding: 10px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: none;
+        }
+        
+        @media (max-width: 768px) {
+            .parallax h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="parallax">
+        <h1 id="heroText">Captain America's Shield</h1>
+    </div>
+
+    <script>
+        window.addEventListener('load', function() {
+            document.getElementById('heroText').classList.add('show');
+        });
+    </script>
+
+    <section>
+        <h2>About the Shield</h2>
+        <p>
+            Captain America's shield is one of the most iconic weapons in comic history. Made from Vibranium, it absorbs kinetic energy and is nearly indestructible.
+        </p>
+    </section>
+
+    <section>
+        <h2>Composition & Features</h2>
+        <ul>
+            <li><strong>Material:</strong> Vibranium</li>
+            <li><strong>Design:</strong> Circular with star emblem</li>
+            <li><strong>Power:</strong> Absorbs shock and rebounds</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>The Shield in Action</h2>
+
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/C43cdTk0kao" title="Captain America Shield" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+    </iframe>
+        </div>
+
+        <p style="text-align:center;">Watch the legendary shield in action!</p>
+
+    </section>
+
+    <section>
+        <h2>Legacy</h2>
+        <p>
+            The shield represents justice, courage, and hope. It has been passed through generations of heroes.
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2026 Captain America Fan Page
+    </footer>
+
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+
+</body>
+
+</html>

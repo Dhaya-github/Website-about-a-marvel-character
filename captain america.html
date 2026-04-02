@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captain America - The First Avenger</title>
+    <link rel="icon" type="image/x-icon" href="icon.png">
+    <link rel="stylesheet" href="captain-america.css">
+    <style>
+        body {
+            background-image: url('index/index.png'); /* Add your background image here */
+            background-size: cover;
+            background-position: center;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            transition: background 0.5s ease-in-out; /* Smooth background transition */
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+            padding: 1em;
+            text-align: center;
+            transition: background-color 0.5s ease-in-out;
+        }
+
+        header img {
+            width: 200px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header img:hover {
+            transform: rotate(360deg); /* Rotate effect on hover */
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            margin-top: 1em;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+        }
+
+        nav ul li a:hover {
+            background-color: #000000; /* Red background on hover */
+            color: #fff;
+        }
+
+        #hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        #hero h1 {
+            font-size: 4rem;
+            margin-bottom: 0.5em;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        #hero p {
+            font-size: 1.5rem;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        #intro {
+            padding: 3em;
+            background-color: rgba(255, 255, 255, 0.8);
+            color: #333;
+            transition: background-color 0.5s ease-in-out;
+        }
+
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 1.5em 0;
+            transition: background-color 0.5s ease-in-out;
+        }
+
+        /* Hover effects */
+        header:hover,
+        footer:hover {
+            background-color: #d62828; /* Red on hover */
+        }
+
+        #intro:hover {
+            background-color: rgba(255, 255, 255, 1); /* Solid background on hover */
+        }
+
+        #hero:hover {
+            opacity: 0.9; /* Slight fade on hover */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="https://www.marvel.com/teams-and-groups/avengers" target="_blank">
+        <img src="shield-logo.png"> </a>
+        <nav>
+            <ul>
+                <li><a href="journey/journey.html">JOURNEY</a></li>
+                <li><a href="movies/movies.html">MOVIES</a></li>
+                <li><a href="shield/shield.html">SHIELD</a></li>
+                <li><a href="gallery/gallery.html">GALLERY</a></li>
+               <!-- <li><a href="#contact">DEVELOPER</a></li>-->
+            </ul>
+        </nav>
+    </header>
+    <section id="hero">
+        <div class="hero-content">
+            <h1>The First Avenger</h1>
+            <p>Discover the legacy of Captain America, the symbol of hope and justice in the Marvel Universe.</p>
+        </div>
+    </section>
+    <section id="intro">
+        <h2>Who is Captain America?</h2>
+        <p>Captain America, also known as Steve Rogers, is one of the most iconic superheroes in the Marvel Universe...</p>
+    </section>
+    <footer>
+        <p>&copy; 2024 Captain America. All rights reserved.</p>
+    </footer>
+</body>
+</html>
